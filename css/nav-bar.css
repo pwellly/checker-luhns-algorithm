@@ -1,0 +1,66 @@
+#nav-bar {
+    background-color: var(--primary-color);
+
+    font: 1.5rem var(--nav-font);
+    color: var(--nav-color);
+
+    height: 5rem;
+    width: 100%;
+}
+
+#nav-bar ol {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+#nav-bar ol a {
+    text-decoration: none;
+    color: var(--nav-font);
+}
+
+#title {
+    align-self: center;
+    display: flex;
+    height: 2rem;
+    font-weight: 800;
+    gap: 8px;
+}
+
+#title a {
+    height: 1.5rem;
+    width: 1.5rem;
+    flex-shrink: 0;
+    align-self: center;
+    cursor: pointer;
+
+    background-image: url('../img/icon-credit-card-white.png');
+    background-size: cover;
+    background-color: transparent;
+    background-repeat: no-repeat;
+}
+
+#nav-empty {
+    align-self: center;
+    height: 2rem;
+    width: 20rem;
+}
+
+#btn1 {
+    align-self: center;
+    height: 2rem;
+}
+
+#btn2 {
+    height: 2rem;
+    align-self: center;
+}
+
+#btn3 {
+    height: 2rem;
+    align-self: center;
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<script type="text/javascript" src="index.js" defer></script>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/nav-bar.css">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1ITB's Luhn's Algorithm</title>
+</head>
+
+<body>
+    <div id="nav-bar">
+        <ol>
+            <li id="title">
+                <a href="#" id="btn1"></a>
+                LuhnCheck
+            </li>
+            <li id="nav-empty"></li>
+            <a href="#" id="btn1"> How It Works </a>
+            <a href="#" id="btn2"> Card Checker </a>
+            <a href="#" id="btn3"> About </a>
+        </ol>
+    </div>
+
+    <section id="main-box">
+        <div id="main-box-tab">
+            <div id="circle-red"></div>
+            <div id="circle-yellow"></div>
+            <div id="circle-green"></div>
+        </div>
+        <h1 id="title">LUHN'S ALGORITHM</h1>
+        <p id="subtitle">Credit Card Validity Checker</p>
+        <p id="result-validate">[ENTER CARD NUMBER]</p>
+        <div id="user-actions">
+            <div id="cardNumberBox">
+                <div id="card-icon"></div>
+                <input type="text" id="cardNumberInput" placeholder="Enter a Credit Card Number..." maxlength="20"></input>
+                <div id="verify-icon"></div>
+            </div>
+            <button id="verify-btn" onclick="sum(document.getElementById('cardNumber').value)">VERIFY!</button>
+        </div>
+    </section>
+
+</body>
+</html>
