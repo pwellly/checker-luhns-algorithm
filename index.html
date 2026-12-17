@@ -4,6 +4,7 @@
 <script type="text/javascript" src="index.js" defer></script>
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/nav-bar.css">
+<link rel="stylesheet" href="css/main-box.css">
 
 <head>
     <meta charset="UTF-8">
@@ -32,15 +33,15 @@
             <div id="circle-green"></div>
         </div>
         <h1 id="title">LUHN'S ALGORITHM</h1>
-        <p id="subtitle">Credit Card Validity Checker</p>
+        <p id="subtitle">Card Validity Checker</p>
         <p id="result-validate">[ENTER CARD NUMBER]</p>
         <div id="user-actions">
             <div id="cardNumberBox">
                 <div id="card-icon"></div>
-                <input type="text" id="cardNumberInput" placeholder="Enter a Credit Card Number..." maxlength="20"></input>
+                <input type="text" id="cardNumberInput" placeholder="Enter a Credit Card Number..." maxlength="30"></input>
                 <div id="verify-icon"></div>
             </div>
-            <button id="verify-btn" onclick="sum(document.getElementById('cardNumber').value)">VERIFY!</button>
+            <button id="verify-btn" onclick="verify(document.getElementById('cardNumberInput').value)">VERIFY!</button>
         </div>
     </section>
 
