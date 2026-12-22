@@ -1,9 +1,11 @@
 const verifyBox = document.getElementById('cardNumberBox');
 const verifyText = document.getElementById('result-validate');
-const verifyIcon = document.getElementById('verify-icon');
+const verifyIcon = document.getElementById('icon-verify');
 
 // BUTTON ON CLICK
 function verify(inputCardNumber) {
+    const soundValid = new Audio("/audio/valid.mp3");
+    const soundInvalid = new Audio("/audio/invalid.mp3");
     const cardType = [
         ["34", "34", "AMERICAN EXPRESS (PH CREDIT)"],
         ["37", "37", "AMERICAN EXPRESS (PH CREDIT)"],
@@ -26,12 +28,16 @@ function verify(inputCardNumber) {
         verifyText.textContent = "VALID CARD NUMBER!";
         verifyText.style.color = "var(--check-valid)";
         verifyBox.style.border = "solid 2px var(--check-valid)";
-        verifyIcon.style.backgroundImage = "url('../img/icon-valid.png')";
+        verifyIcon.style.backgroundImage = "url('img/icon-valid.png')";
+        soundValid.currentTime = 0;
+        soundValid.play();
     } else {
         verifyText.textContent = "INVALID CARD NUMBER!";
         verifyText.style.color = "var(--check-invalid)";
         verifyBox.style.border = "solid 2px var(--check-invalid)";
-        verifyIcon.style.backgroundImage = "url('../img/icon-invalid.png')";
+        verifyIcon.style.backgroundImage = "url('img/icon-invalid.png')";
+        soundInvalid.currentTime = 0;
+        soundInvalid.play();
     }
 }
 

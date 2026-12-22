@@ -1,3 +1,11 @@
+/* Phones 320px-600px */
+@media only screen and (min-width: 320) {}
+
+/* Phones 600px-1024px */
+@media only screen and (min-width: 600) {}
+
+/* Laptop/Desktop 1024px-1440px */
+@media only screen and (min-width: 0px) {
 #nav-bar {
     background-color: var(--primary-color);
 
@@ -23,7 +31,7 @@
     color: var(--nav-font);
 }
 
-#title {
+#nav-bar-title {
     align-self: center;
     display: flex;
     height: 2rem;
@@ -31,14 +39,14 @@
     gap: 8px;
 }
 
-#title a {
+#nav-bar-title a {
     height: 1.5rem;
     width: 1.5rem;
     flex-shrink: 0;
     align-self: center;
     cursor: pointer;
 
-    background-image: url('../img/icon-credit-card-white.png');
+    background-image: url('/img/icon-credit-card-white.png');
     background-size: cover;
     background-color: transparent;
     background-repeat: no-repeat;
@@ -47,7 +55,7 @@
 #nav-empty {
     align-self: center;
     height: 2rem;
-    width: 20rem;
+    width: clamp(1rem, -0.75rem + 8vw, 8rem);
 }
 
 #btn1 {
@@ -63,4 +71,5 @@
 #btn3 {
     height: 2rem;
     align-self: center;
+}
 }

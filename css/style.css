@@ -4,6 +4,9 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
 
 :root {
+    --main-p-fontsize: clamp(0.2rem, calc(1.5vw - 0.3rem), 1rem);
+    --main-title-fontsize: clamp(1rem, calc(3vw - 0.2rem), 2.5rem);
+    --nav-fontsize: clamp(1rem, calc(3vw - 0.2rem), 1.5rem);
     --primary-color: #1f1a3c;
     --background-main: linear-gradient(0deg, #4410a8, #723fd8);
     --background-dots: radial-gradient(rgba(121, 73, 217, 0.3) 0.4rem, transparent 15%);
@@ -13,8 +16,18 @@
     --check-nothing: white;
     --check-invalid: #ff5757;
     --check-valid: #7ed957;
+    --info-box-bg: #1a2b45;
+    --info-box-border: #6a8fbd;
 }
 
+/* Phones 320px-600px */
+@media only screen and (min-width: 320) {}
+
+/* Phones 600px-1024px */
+@media only screen and (min-width: 600) {}
+
+/* Laptop/Desktop 1024px-1440px */
+@media only screen and (min-width: 0px) {
 body {
     font-family: "Inter", sans-serif;
     background-image:   var(--background-dots),
@@ -23,6 +36,8 @@ body {
     background-repeat:  repeat,
                         no-repeat;
     height: 100dvh;
+    width: 100dvw;
     margin: 0;
     display: grid;
+}
 }

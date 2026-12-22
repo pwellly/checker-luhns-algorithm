@@ -9,13 +9,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>1ITB's Luhn's Algorithm</title>
+    <title>1ITB's Luhn Algorithm</title>
 </head>
 
 <body>
     <div id="nav-bar">
         <ol>
-            <li id="title">
+            <li id="nav-bar-title">
                 <a href="#" id="btn1"></a>
                 LuhnCheck
             </li>
@@ -32,16 +32,35 @@
             <div id="circle-yellow"></div>
             <div id="circle-green"></div>
         </div>
-        <h1 id="title">LUHN'S ALGORITHM</h1>
-        <p id="subtitle">Card Validity Checker</p>
+        <h1 id="main-box-title">LUHN ALGORITHM</h1>
+        <p id="main-box-subtitle">Card Validity Checker</p>
+        <div class="main-box-empty"></div>
+        <div id="info-box">
+            <div id="icon-info"></div>
+            <p>Luhn Algorithm is a checksum formula used to validate a variety of identification numbers. (i.e., credit card)</p>
+        </div>
+        <div class="main-box-empty"></div>
+        <div class="main-box-empty"></div>
+        <div class="main-box-empty"></div>
+        <div class="main-box-empty"></div>
+        <div class="main-box-empty"></div>
         <p id="result-validate">[ENTER CARD NUMBER]</p>
+        <div class="main-box-empty"></div>
+        <div class="main-box-empty"></div>
+        <div class="main-box-empty"></div>
+        <div class="main-box-empty"></div>
         <div id="user-actions">
             <div id="cardNumberBox">
-                <div id="card-icon"></div>
+                <div id="icon-card"></div>
                 <input type="text" id="cardNumberInput" placeholder="Enter a Credit Card Number..." maxlength="30"></input>
-                <div id="verify-icon"></div>
+                <div id="icon-verify"></div>
             </div>
-            <button id="verify-btn" onclick="verify(document.getElementById('cardNumberInput').value)">VERIFY!</button>
+            <a id="verify-btn" onclick="verify(document.getElementById('cardNumberInput').value)">
+                <p>VERIFY!</p>
+                <div id="verify-border-mask">
+                    <div id="verify-border-glow"></div>
+                </div>
+            </a>
         </div>
     </section>
 
