@@ -4,8 +4,8 @@ const verifyIcon = document.getElementById('icon-verify');
 
 // BUTTON ON CLICK
 function verify(inputCardNumber) {
-    const soundValid = new Audio("/audio/valid.mp3");
-    const soundInvalid = new Audio("/audio/invalid.mp3");
+    const soundValid = new Audio("audio/valid.mp3");
+    const soundInvalid = new Audio("audio/invalid.mp3");
     const cardType = [
         ["34", "34", "AMERICAN EXPRESS (PH CREDIT)"],
         ["37", "37", "AMERICAN EXPRESS (PH CREDIT)"],
