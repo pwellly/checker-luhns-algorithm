@@ -1,14 +1,39 @@
+/* Animation */
+@keyframes shake {
+    0% { transform: scale(1) translate(0.5px, 0.5px) rotate(0deg); }
+    33% { transform: scale(1.1) translate(-1.5px, 0.5px) rotate(0.5deg); }
+    66% { transform: scale(0.9) translate(1.5px, -0.5px) rotate(-0.5deg); }
+    100% { transform: scale(1) translate(0px, 0px) rotate(0deg); }
+}
+
+@keyframes rotateShine {
+    0% { transform: rotate(0deg) translate(-50%, -50%); }
+    100% { transform: rotate(360deg) translate(-50%, -50%); }
+}
+
+/* Phones 320px-600px */
+@media only screen and (min-width: 320) {}
+
+/* Phones 600px-1024px */
+@media only screen and (min-width: 600) {}
+
+/* Laptop/Desktop 1024px-1440px */
+@media only screen and (min-width: 0px) {
 #main-box {
     border: solid 2px white;
     border-radius: 15px;
     background-color: #111727;
     justify-self: center;
-    height: 55dvh;
-    width: 75dvw;
+    height: 55vh;
+    width: 75vw;
     padding: 0.5rem;
 
-    font: 1000 1rem "Inter", sans-serif;
+    font: 1rem "Inter", sans-serif;
     color: white;
+}
+
+.main-box-empty {
+    height: 1rem;
 }
 
 #main-box-tab {
@@ -20,21 +45,21 @@
     padding-left: 0.5rem;
 }
 
-#main-box-tab #circle-red {
+#circle-red {
     background-color: #ff7d7d;
     border-radius: 100%;
     height: 0.75rem;
     width: 0.75rem;
     align-self: center;
 }
-#main-box-tab #circle-yellow {
+#circle-yellow {
     background-color: #fff27d;
     border-radius: 100%;
     height: 0.75rem;
     width: 0.75rem;
     align-self: center;
 }
-#main-box-tab #circle-green {
+#circle-green {
     background-color: #8bff7d;
     border-radius: 100%;
     height: 0.75rem;
@@ -42,25 +67,59 @@
     align-self: center;
 }
 
-#main-box #title {
+
+/* Information */
+#main-box-title {
     margin-top: 0.5rem;
     margin-bottom: 0;
-    height: 3rem;
-    font: 600 2.5rem "Poppins", sans-serif;
+    height: clamp(1rem, calc(2.25vw + 0.8rem), 3rem);
+    font: 600 var(--main-title-fontsize) "Poppins", sans-serif;
     justify-self: center;
 }
 
-#main-box #subtitle {
+#main-box-subtitle {
     height: auto;
     margin: 0;
-    font: 300 1rem "DM Sans", sans-serif;
+    font: 300 var(--main-p-fontsize) "DM Sans", sans-serif;
     color: #d2d2d2;
     justify-self: center;
 }
 
-#main-box #result-validate {
-    margin-top: 10rem;
-    margin-bottom: 10rem;
+#info-box {
+    background-color: var(--info-box-bg);
+    border: var(--info-box-border) dashed 2px;
+    border-radius: 5px;
+    height: 2.5rem;
+    width: 85%;
+    display: flex;
+    justify-self: center;
+    align-content: center;
+    padding-left: 1.2rem;
+    padding-right: 1.2rem;
+    gap: 1rem;
+}
+
+#icon-info {
+    height: 1.35rem;
+    width: 1.35rem;
+    flex-shrink: 0;
+    align-self: center;
+
+    background-image: url('/img/icon-info.png');
+    background-size: cover;
+    background-color: transparent;
+    background-repeat: no-repeat;
+}
+
+#info-box p {
+    align-self: center;
+    font-size: var(--main-p-fontsize);
+    margin: 0;
+}
+
+/* Validating */
+#result-validate {
+    margin-block: clamp(1.5rem, 3vh, 3rem);
     justify-self: center;
     font: 600 2.5rem "Poppins", sans-serif;
     color: white;
@@ -74,25 +133,25 @@
 
 #cardNumberBox {
     background-color: #1e2938;
-    width: 40dvw;
+    width: clamp(1rem, -0.75rem + 60%, 30rem);
     border-radius: 5px;
     border: solid 2px var(--check-nothing);
     box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
-    display: grid;
+    display: flex;
     grid-template-columns: repeat(3, 1fr);
     gap: 1rem;
     padding-top: 0.25rem;
     padding-bottom: 0.25rem;
 }
 
-#card-icon {
+#icon-card {
     height: 1.25rem;
     width: 1.25rem;
     margin-left: 1rem;
     flex-shrink: 0;
     align-self: center;
 
-    background-image: url('../img/icon-credit-card-white.png');
+    background-image: url('/img/icon-credit-card-white.png');
     background-size: cover;
     background-color: transparent;
     background-repeat: no-repeat;
@@ -103,7 +162,7 @@
     justify-self: center;
     border: none;
     font: 500 1rem "Poppins", sans-serif;
-    width: clamp(30vw, 30vw, 80vw);
+    width: 80%;
     color: white;
 }
 
@@ -113,33 +172,88 @@
     border: none;
 }
 
-#verify-icon {
+#icon-verify {
     height: 1.25rem;
     width: 1.25rem;
     margin-right: 1rem;
     flex-shrink: 0;
     align-self: center;
-    justify-self: right;
 
-    background-image: url('../img/icon-netural.png');
+    background-image: url('/img/icon-netural.png');
     background-size: cover;
     background-color: transparent;
     background-repeat: no-repeat;
 }
 
 #verify-btn {
-  background-color: #3cc1c9;
-  color: #ffffff;
-  width: 20dvw;
-  border-radius: 60px;
-  font: 500 1rem "Poppins", sans-serif;
-  border: solid 2px #802572;
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
-  cursor: pointer;
-  transition: all 0.2s ease;
+    user-select: none;
+    background-color: #367f91;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    color: #ffffff;
+    text-shadow: 
+    0 0 3px #ffffff;
+    width: clamp(1rem, -0.75rem + 20%, 10rem);
+    border-radius: 10px;
+    font: 600 1rem "Poppins", sans-serif;
+    border: solid 2px #101730;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+#verify-btn p {
+    align-self: center;
+    margin: 0;
+    padding: 0;
 }
 
 #verify-btn:hover {
-  transform: scale(1.08);
-  background-color: #4dd2d8;
+    background-color: #5da5b2;
+    scale: 1.1;
+    animation-iteration-count: 1;
+}
+
+#verify-border-mask {
+    border: 2px solid transparent;
+    position: absolute;
+    border-radius: 10px;
+    padding: 0;
+    margin: 0;
+    height: 100%;
+    width: 100%;
+    box-sizing: border-box;
+    mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0) border-box;
+    mask-composite: exclude;
+}
+
+#verify-border-glow {
+    background: conic-gradient(
+        from 0deg,
+        transparent 0%,
+        rgba(255, 255, 255, 0.15) 6%,
+        rgba(255, 255, 255, 0.85) 12%,
+        #ffffff 15%,
+        rgba(255, 255, 255, 0.85) 18%,
+        rgba(255, 255, 255, 0.15) 26%,
+        transparent 34%,
+        transparent 100%
+    );
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 120%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    transform: translate(-50%, -50%);
+    transform-origin: 0 0;
+    animation: rotateShine 4s linear infinite;
+}
+
+#verify-btn:active {
+    scale: 0.9;
+    transition-duration: 0.05s;
+}
 }
